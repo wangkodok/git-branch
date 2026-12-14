@@ -8,3 +8,6 @@ git config user.email "..."
 git branch 브랜치 이름  
 git branch  
 git push origin 브랜치 이름  
+
+브랜치 변경  
+git switch 브랜치 이름  
